@@ -6,7 +6,7 @@
 [![GitHub Stars](https://img.shields.io/github/stars/Xzcv-hub/Awesome-Memory-in-VLM?style=social)](https://github.com/Xzcv-hub/Awesome-Memory-in-VLM/stargazers)
 [![License](https://img.shields.io/badge/License-CC--BY--4.0-blue.svg)](LICENSE)
 [![Papers](https://img.shields.io/badge/Papers-350%2B-green)](#paper-list)
-[![Version](https://img.shields.io/badge/Version-v.3.0-orange)](https://github.com/Xzcv-hub/Awesome-Memory-in-VLM/releases)
+[![Version](https://img.shields.io/badge/Version-v.30-orange)](https://github.com/Xzcv-hub/Awesome-Memory-in-VLM/releases)
 [![Xiaohongshu Mentions](https://img.shields.io/badge/Xiaohongshu-Mentions-red?logoColor=white)](http://xhslink.com/o/5f7VnlQzGzS)
 [![DOI](https://img.shields.io/badge/DOI-10.20944%2Fpreprints202607.1539.v3-blue)](https://www.preprints.org/manuscript/202607.1539)
 
