@@ -917,6 +917,7 @@ Memory in Vision-Language Models
 | TAMEing Long Contexts in Personalization: Towards Training-Free and State-Aware MLLM Personalized Assistant | [arXiv](https://arxiv.org/abs/2512.21616) |
 | MemLens: Benchmarking Multimodal Long-Term Memory in Large Vision-Language Models | [arXiv](https://arxiv.org/abs/2605.14906) |
 | Mem-Gallery: Benchmarking Multimodal Long-Term Conversational Memory for MLLM Agents | [arXiv](https://arxiv.org/abs/2601.03515) |
+| [ReMynd](https://remyndai.com) | [remyndai.com](https://remyndai.com) |
 
 ### Virtual-Environment Interaction
 
